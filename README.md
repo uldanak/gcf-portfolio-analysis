@@ -49,5 +49,7 @@ Or open `GCF_Portfolio_Analysis.ipynb`.
 - No project-performance/default/delay data, so this is not a formal risk analysis.
 - Entities with `# Approved = 0` should not be labeled underperforming without accreditation timing/stage context.
 
+<img width="1416" height="1447" alt="GCF_Final_Dashboard_Preview" src="https://github.com/user-attachments/assets/151be96c-f675-42d6-8381-39591c56707e" />
+
 
 *Independent analysis for portfolio purposes. Not an official GCF analysis.*
