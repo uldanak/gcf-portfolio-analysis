@@ -1,0 +1,31 @@
+GCF Portfolio Analysis — Key Metrics
+
+Projects: 358
+Project-level FA financing: $20.42B
+Countries: 155
+Countries with FA financing: 135
+Entities: 177
+Readiness activities: 876
+
+Top 10 countries: 27.4% of country-level FA financing
+Top 20 countries: 44.1%
+Top 10 entities: 56.1% of entity-level FA financing
+
+Large projects: 18.2% of projects, 49.5% of project financing
+
+International entities: 32.8% of entities, 79.2% of financing
+National entities: 54.8% of entities, 9.4% of financing
+Entities with zero approved FAs: 97/177 (54.8%)
+
+LDC: 7.86 FAs/country; $17.4M average financing/FA
+Non-LDC: 5.98 FAs/country; $21.7M average financing/FA
+SIDS: 8.18 RPs/country; 4.13 FAs/country
+Non-SIDS: 6.80 RPs/country; 7.32 FAs/country
+
+Pearson correlation (# RP vs # FA): 0.41
+Spearman correlation (# RP vs # FA): 0.51
+
+Interpretation safeguards:
+- Correlation is not causation.
+- Concentration is not automatically risk.
+- # Approved = 0 is not automatically underperformance.
