@@ -1,55 +1,117 @@
 # GCF Portfolio Analysis: Funding, Coverage & Management Insights
 
-Independent portfolio analysis using public Green Climate Fund (GCF) Open Data Library exports.
+Independent analysis of public Green Climate Fund (GCF) portfolio data
+using Python and Excel.
 
-## Main business question
-**How is the GCF portfolio distributed across countries, projects and delivery entities, and what patterns may warrant management attention?**
+This project explores how GCF financing is distributed across countries,
+projects, and delivery entities, and highlights portfolio patterns that
+may be useful for management reporting and decision-making.
 
-## Questions answered
-1. How concentrated is GCF financing?
-2. Does project count tell the same story as financing exposure?
-3. How broad is country coverage, particularly for LDCs and SIDS?
-4. How is the portfolio delivered through International, Regional and National entities?
-5. What does Readiness Programme activity tell us about the project-preparation pipeline?
+## Dashboard
+
+![GCF Portfolio Analysis Dashboard](outputs/GCF_Final_Dashboard_Preview.png)
+
+The dashboard summarizes the analysis through four perspectives:
+
+-   **WHERE** --- How is financing distributed across countries?
+-   **WHAT** --- How do project counts compare with financing exposure?
+-   **THROUGH WHOM** --- How is financing distributed across entity
+    types?
+-   **PREPARATION** --- How is Readiness engagement associated with
+    Funded Activities?
+
+## Key Findings
+
+-   **Country concentration:** Top 20 countries account for
+    approximately **44.1%** of country-level FA financing.
+-   **Project size:** Large projects represent **18.2%** of projects but
+    approximately **49.5%** of project-level financing.
+-   **Entity concentration:** Top 10 entities account for approximately
+    **56.1%** of entity-level FA financing.
+-   **Delivery structure:** International entities represent
+    approximately **32.8%** of entities but approximately **79.2%** of
+    entity-level financing.
+-   **Readiness:** Readiness Programme activity and Funded Activity
+    participation show a moderate positive association (Pearson r ≈
+    **0.41**, Spearman rho ≈ **0.51**). This does not imply causation.
+
+### Main Management Insight
+
+**Portfolio counts and financing exposure tell different stories.**
+
+Project counts, entity counts, and activity counts should therefore be
+considered alongside financing exposure when monitoring the portfolio.
 
 ## Data
-Official source: https://data.greenclimate.fund/public
 
-Snapshot:
-- 358 projects
-- 155 countries
-- 177 entities
-- 876 readiness activities
+Official source: Green Climate Fund Open Data Library ---
+https://data.greenclimate.fund/public
 
-## Key findings
-- Top 20 countries account for about **44.1%** of country-level FA financing.
-- Top 10 entities account for about **56.1%** of entity-level FA financing.
-- Large projects are about **18.2%** of projects but **49.5%** of project financing.
-- International entities are about **32.8%** of entities but **79.2%** of financing.
-- National entities are about **54.8%** of entities but **9.4%** of financing.
-- Readiness activity and funded-activity participation show a moderate positive association (Pearson r=0.41, Spearman rho=0.51); this is descriptive, not causal.
+Dataset snapshot:
 
-## Management interpretation
-Counts alone are insufficient for portfolio monitoring. Project volume, entity count and readiness activity count should be shown alongside financing exposure.
+-   **358** projects
+-   **155** countries
+-   **177** entities
+-   **876** Readiness Programme activities
 
-## Run
-```bash
-pip install -r requirements.txt
-python src/analysis.py
-```
+Cleaned CSV versions used for the analysis are included in the `data/`
+directory.
 
-Or open `GCF_Portfolio_Analysis.ipynb`.
+## Tools
+
+Python, pandas, NumPy, matplotlib, Excel, Jupyter Notebook
+
+## Project Structure
+
+    gcf-portfolio-analysis/
+    ├── data/
+    ├── outputs/
+    ├── src/
+    │   └── analysis.py
+    ├── GCF_Portfolio_Analysis.ipynb
+    ├── GCF_Portfolio_Analysis_Dashboard.xlsx
+    ├── PROJECT_REPORT.md
+    ├── DASHBOARD_GUIDE.md
+    ├── requirements.txt
+    └── README.md
+
+## Methodology
+
+The analysis focuses on country coverage and financing concentration,
+project size and financing exposure, entity delivery structure, and the
+relationship between Readiness Programme engagement and Funded
+Activities.
+
+The workflow includes data cleaning, aggregation, descriptive analysis,
+concentration analysis, visualization, and correlation analysis.
+
+## Reproduce the Analysis
+
+Install dependencies:
+
+    pip install -r requirements.txt
+
+Run the analysis:
+
+    python src/analysis.py
+
+Alternatively, open and run `GCF_Portfolio_Analysis.ipynb`.
 
 ## Limitations
-- Public-data snapshot, not a live GCF system.
-- Multi-country projects can complicate country-level aggregation.
-- Readiness `Delivery Partner` is blank in this export.
-- Some readiness `Activity` values are missing.
-- Readiness vs funded activity is correlational.
-- No project-performance/default/delay data, so this is not a formal risk analysis.
-- Entities with `# Approved = 0` should not be labeled underperforming without accreditation timing/stage context.
 
-<img width="1416" height="1447" alt="GCF_Final_Dashboard_Preview" src="https://github.com/user-attachments/assets/151be96c-f675-42d6-8381-39591c56707e" />
+-   The analysis uses a public-data snapshot rather than a live GCF
+    system.
+-   Multi-country projects can complicate country-level financing
+    aggregation.
+-   Some fields in the Readiness export contain missing values.
+-   The Readiness--Funded Activities relationship is correlational and
+    should not be interpreted as causal.
+-   The available data do not support a formal assessment of project
+    performance or financial risk.
+-   Entity activity should be interpreted together with accreditation
+    stage and timing.
 
+------------------------------------------------------------------------
 
-*Independent analysis for portfolio purposes. Not an official GCF analysis.*
+*Independent portfolio project based on publicly available GCF data.
+This is not an official Green Climate Fund analysis.*
