@@ -49,8 +49,5 @@ Or open `GCF_Portfolio_Analysis.ipynb`.
 - No project-performance/default/delay data, so this is not a formal risk analysis.
 - Entities with `# Approved = 0` should not be labeled underperforming without accreditation timing/stage context.
 
-## CV-ready description
-**GCF Portfolio Analysis | Python, Data Analysis, Visualization**  
-Analyzed public GCF portfolio data across 358 projects, 155 countries, 177 entities and 876 readiness activities. Assessed financing concentration, country coverage, delivery structure and the relationship between readiness engagement and funded activities; created management-oriented visualizations and documented analytical limitations.
 
 *Independent analysis for portfolio purposes. Not an official GCF analysis.*
