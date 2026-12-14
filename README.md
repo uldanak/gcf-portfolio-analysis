@@ -34,6 +34,8 @@ The dashboard summarizes the analysis through four perspectives:
 -   **Readiness:** Readiness Programme activity and Funded Activity
     participation show a moderate positive association (Pearson r ≈
     **0.41**, Spearman rho ≈ **0.51**). This does not imply causation.
+-   **Readiness grant size:** the average Readiness grant grew from
+    about **$0.19M** (2015) to **$1.36M** (2025).
 
 ### Main Management Insight
 
@@ -59,15 +61,15 @@ directory.
 
 ## Tools
 
-Python, pandas, NumPy, matplotlib, Excel, Jupyter Notebook
+Python (pandas, matplotlib), SQL (SQLite), Excel, Jupyter Notebook
 
 ## Project Structure
 
     gcf-portfolio-analysis/
     ├── data/
     ├── outputs/
-    ├── src/
-    │   └── analysis.py
+    ├── sql/
+    │   └── queries.sql
     ├── GCF_Portfolio_Analysis.ipynb
     ├── GCF_Portfolio_Analysis_Dashboard.xlsx
     ├── PROJECT_REPORT.md
@@ -85,17 +87,26 @@ Activities.
 The workflow includes data cleaning, aggregation, descriptive analysis,
 concentration analysis, visualization, and correlation analysis.
 
+-   **Notebook:** `GCF_Portfolio_Analysis.ipynb` walks through each
+    question step by step in pandas.
+-   **SQL:** `sql/queries.sql` answers the key questions again in SQL
+    (window functions, CTEs, conditional aggregation); the notebook
+    runs them on an in-memory SQLite database and the results match.
+-   **Data cleaning note:** Readiness approval dates are exported as
+    Russian-locale text (e.g. `1 мая 2015 г.`) and are parsed
+    explicitly before the time-trend analysis.
+
 ## Reproduce the Analysis
 
 Install dependencies:
 
     pip install -r requirements.txt
 
-Run the analysis:
+Run the notebook from the repository root:
 
-    python src/analysis.py
+    jupyter notebook GCF_Portfolio_Analysis.ipynb
 
-Alternatively, open and run `GCF_Portfolio_Analysis.ipynb`.
+Charts are saved to `outputs/`.
 
 ## Limitations
 

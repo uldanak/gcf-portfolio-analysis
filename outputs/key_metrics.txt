@@ -29,3 +29,5 @@ Interpretation safeguards:
 - Correlation is not causation.
 - Concentration is not automatically risk.
 - # Approved = 0 is not automatically underperformance.
+
+Readiness average grant size: $0.19M (2015) -> $1.36M (2025)
